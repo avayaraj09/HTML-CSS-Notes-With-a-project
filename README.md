@@ -4,8 +4,9 @@ Welcome to my HTML and CSS learning repository!
 
 This repository documents my journey of learning front-end web development. It includes topic-wise notes, code examples, practical exercises, and projects created while exploring HTML5 and CSS3.
 
-## 📚 Repository Structure
+## 📂 Repository Structure
 
+```text
 HTML-and-CSS/
 │
 ├── 01_HTML/
@@ -30,7 +31,7 @@ HTML-and-CSS/
 ├── 03_Project/
 │
 └── README.md
-
+```
 ## 🛠️ Technologies
 
 - HTML5
